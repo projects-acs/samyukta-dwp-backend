@@ -1,6 +1,7 @@
 import favicon from '../extensions/favicon.png';
 import logo from '../extensions/logo.png';
 import authLogo from '../extensions/auth-logo.png';
+import { setupOpenFrontendButton } from './openFrontendButton';
 
 export default {
   config: {
@@ -48,6 +49,7 @@ export default {
     },
   },
   bootstrap(app) {
-    console.log(app);
+    // "Open Website" button next to the "Hello {name}" greeting
+    setupOpenFrontendButton();
   },
 };
