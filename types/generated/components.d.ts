@@ -41,6 +41,7 @@ export interface SharedMenuItem extends Struct.ComponentSchema {
   };
   attributes: {
     children: Schema.Attribute.Component<'shared.link-item', true>;
+    clickable: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<true>;
     customPath: Schema.Attribute.String;
     label: Schema.Attribute.String & Schema.Attribute.Required;
     order: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;

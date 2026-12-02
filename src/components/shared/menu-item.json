@@ -36,6 +36,10 @@
       "type": "boolean",
       "default": true
     },
+    "clickable": {
+      "type": "boolean",
+      "default": true
+    },
     "order": {
       "type": "integer",
       "default": 0
